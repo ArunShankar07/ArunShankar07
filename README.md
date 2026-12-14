@@ -13,6 +13,7 @@
 <p>
   <a href="https://github.com/ArunShankar07"><img src="https://img.shields.io/badge/GitHub-ArunShankar07-161B22?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/arunshankar07/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/arunnn.07x/"><img src="https://img.shields.io/badge/Instagram-%40arunnn.07x-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=ArunShankar07&style=for-the-badge&color=7657D5&label=PROFILE+VIEWS" />
 </p>
 
