@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./arun-github-banner.gif" width="100%" alt="Animated dark cyberpunk developer banner" />
+<img src="./arun-github-banner.gif" width="48%" alt="Animated dark cyberpunk developer banner" />
 
 <h1>ARUN SHANKAR P</h1>
 <p><strong>AI &amp; Data Science Student · Full Stack Developer</strong></p>
