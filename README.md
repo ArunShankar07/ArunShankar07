@@ -2,7 +2,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:080B18,45:24104A,100:075985&text=ARUN%20SHANKAR%20P&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=16&animation=fadeIn" />
+<h1>ARUN SHANKAR P</h1>
+<p><strong>AI &amp; Data Science Student · Full Stack Developer</strong></p>
+<p><em>Building ideas into working projects — one commit at a time.</em></p>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=650&lines=Building+ideas+into+working+projects;Exploring+AI%2C+ML+%26+Web+Development;Learning+by+building+%E2%80%A2+Improving+every+day" alt="Typing SVG" />
